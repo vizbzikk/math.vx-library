@@ -1,0 +1,32 @@
+// math.vx - математическая библиотека
+
+func add(a, b) {
+    return a + b
+}
+
+func subtract(a, b) {
+    return a - b
+}
+
+func multiply(a, b) {
+    return a * b
+}
+
+func divide(a, b) {
+    if (b != 0) {
+        return a / b
+    }
+    return 0
+}
+
+func square(x) {
+    return x * x
+}
+
+func power(x, n) {
+    let result = 1
+    for (i = 1 to n) {
+        result = result * x
+    }
+    return result
+}
